@@ -1,5 +1,5 @@
 [package]
-name = "dax-pfp"
+name = "dax-in-rust"
 version = "0.1.0"
 edition = "2024"
 description = "Dax's watercolour profile picture, painted procedurally in pure Rust with zero dependencies."

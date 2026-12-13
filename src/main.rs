@@ -39,6 +39,6 @@ fn main() {
 }
 
 fn usage(code: i32) -> ! {
-    eprintln!("usage: dax-pfp [--size N] [--out FILE]   (defaults: 1000, dax.png)");
+    eprintln!("usage: dax-in-rust [--size N] [--out FILE]   (defaults: 1000, dax.png)");
     std::process::exit(code)
 }

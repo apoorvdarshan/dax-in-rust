@@ -1,4 +1,4 @@
-# dax-pfp
+# dax-in-rust
 
 Dax's ([@thdxr](https://x.com/thdxr)) watercolour profile picture, painted from
 nothing but Rust code.

@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "dax-pfp"
+name = "dax-in-rust"
 version = "0.1.0"
