@@ -3,10 +3,14 @@
 Dax's ([@thdxr](https://x.com/thdxr)) watercolour profile picture, painted from
 nothing but Rust code.
 
-![dax.png](dax.png)
+| Original | Painted in Rust |
+| :---: | :---: |
+| <img src="original.png" width="380" alt="Original profile picture"> | <img src="dax.png" width="380" alt="The same portrait, painted by this program"> |
 
-No image files, no crates: `[dependencies]` is empty. Everything is generated
-by the program:
+The original is in the repo only for comparison; the program never reads it.
+
+The program uses no image files and no crates: `[dependencies]` is empty.
+Everything is generated in code:
 
 - **Paper**: a cold-press sheet built from elongated cellular grains, lit by a
   low light from the upper left (`src/paper.rs`).
